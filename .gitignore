@@ -1,0 +1,27 @@
+# Video exports and large source media
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.flac
+
+# Editing caches and temporary files
+.cache/
+.cache_*/
+proxy/
+proxies/
+renders/
+temp/
+tmp/
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor backups
+*.bak
+*.autosave
